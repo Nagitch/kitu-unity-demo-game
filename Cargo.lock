@@ -916,7 +916,7 @@ dependencies = [
 [[package]]
 name = "kitu-app-actions"
 version = "0.1.0"
-source = "git+https://github.com/Nagitch/kitu-logic-processor?rev=ff97abdfbd99cd60a9735f3e56ac2ba1d42d7eb2#ff97abdfbd99cd60a9735f3e56ac2ba1d42d7eb2"
+source = "git+https://github.com/Nagitch/kitu-logic-processor?rev=085b695a735ebd35acb8712e80804f903e84e5bd#085b695a735ebd35acb8712e80804f903e84e5bd"
 dependencies = [
  "kitu-osc-ir",
  "serde",
@@ -926,7 +926,7 @@ dependencies = [
 [[package]]
 name = "kitu-core"
 version = "0.1.0"
-source = "git+https://github.com/Nagitch/kitu-logic-processor?rev=ff97abdfbd99cd60a9735f3e56ac2ba1d42d7eb2#ff97abdfbd99cd60a9735f3e56ac2ba1d42d7eb2"
+source = "git+https://github.com/Nagitch/kitu-logic-processor?rev=085b695a735ebd35acb8712e80804f903e84e5bd#085b695a735ebd35acb8712e80804f903e84e5bd"
 dependencies = [
  "thiserror",
 ]
@@ -934,7 +934,7 @@ dependencies = [
 [[package]]
 name = "kitu-data-sqlite"
 version = "0.1.0"
-source = "git+https://github.com/Nagitch/kitu-logic-processor?rev=ff97abdfbd99cd60a9735f3e56ac2ba1d42d7eb2#ff97abdfbd99cd60a9735f3e56ac2ba1d42d7eb2"
+source = "git+https://github.com/Nagitch/kitu-logic-processor?rev=085b695a735ebd35acb8712e80804f903e84e5bd#085b695a735ebd35acb8712e80804f903e84e5bd"
 dependencies = [
  "rusqlite",
  "serde",
@@ -944,7 +944,7 @@ dependencies = [
 [[package]]
 name = "kitu-data-tmd"
 version = "0.1.0"
-source = "git+https://github.com/Nagitch/kitu-logic-processor?rev=ff97abdfbd99cd60a9735f3e56ac2ba1d42d7eb2#ff97abdfbd99cd60a9735f3e56ac2ba1d42d7eb2"
+source = "git+https://github.com/Nagitch/kitu-logic-processor?rev=085b695a735ebd35acb8712e80804f903e84e5bd#085b695a735ebd35acb8712e80804f903e84e5bd"
 dependencies = [
  "kitu-core",
  "serde_json",
@@ -1004,7 +1004,7 @@ dependencies = [
 [[package]]
 name = "kitu-ecs"
 version = "0.1.0"
-source = "git+https://github.com/Nagitch/kitu-logic-processor?rev=ff97abdfbd99cd60a9735f3e56ac2ba1d42d7eb2#ff97abdfbd99cd60a9735f3e56ac2ba1d42d7eb2"
+source = "git+https://github.com/Nagitch/kitu-logic-processor?rev=085b695a735ebd35acb8712e80804f903e84e5bd#085b695a735ebd35acb8712e80804f903e84e5bd"
 dependencies = [
  "kitu-core",
 ]
@@ -1012,7 +1012,7 @@ dependencies = [
 [[package]]
 name = "kitu-osc-ir"
 version = "0.1.0"
-source = "git+https://github.com/Nagitch/kitu-logic-processor?rev=ff97abdfbd99cd60a9735f3e56ac2ba1d42d7eb2#ff97abdfbd99cd60a9735f3e56ac2ba1d42d7eb2"
+source = "git+https://github.com/Nagitch/kitu-logic-processor?rev=085b695a735ebd35acb8712e80804f903e84e5bd#085b695a735ebd35acb8712e80804f903e84e5bd"
 dependencies = [
  "kitu-core",
 ]
@@ -1020,7 +1020,7 @@ dependencies = [
 [[package]]
 name = "kitu-runtime"
 version = "0.1.0"
-source = "git+https://github.com/Nagitch/kitu-logic-processor?rev=ff97abdfbd99cd60a9735f3e56ac2ba1d42d7eb2#ff97abdfbd99cd60a9735f3e56ac2ba1d42d7eb2"
+source = "git+https://github.com/Nagitch/kitu-logic-processor?rev=085b695a735ebd35acb8712e80804f903e84e5bd#085b695a735ebd35acb8712e80804f903e84e5bd"
 dependencies = [
  "kitu-app-actions",
  "kitu-core",
@@ -1033,7 +1033,7 @@ dependencies = [
 [[package]]
 name = "kitu-scripting-rhai"
 version = "0.1.0"
-source = "git+https://github.com/Nagitch/kitu-logic-processor?rev=ff97abdfbd99cd60a9735f3e56ac2ba1d42d7eb2#ff97abdfbd99cd60a9735f3e56ac2ba1d42d7eb2"
+source = "git+https://github.com/Nagitch/kitu-logic-processor?rev=085b695a735ebd35acb8712e80804f903e84e5bd#085b695a735ebd35acb8712e80804f903e84e5bd"
 dependencies = [
  "rhai",
  "serde",
@@ -1043,7 +1043,7 @@ dependencies = [
 [[package]]
 name = "kitu-shell"
 version = "0.1.0"
-source = "git+https://github.com/Nagitch/kitu-logic-processor?rev=ff97abdfbd99cd60a9735f3e56ac2ba1d42d7eb2#ff97abdfbd99cd60a9735f3e56ac2ba1d42d7eb2"
+source = "git+https://github.com/Nagitch/kitu-logic-processor?rev=085b695a735ebd35acb8712e80804f903e84e5bd#085b695a735ebd35acb8712e80804f903e84e5bd"
 dependencies = [
  "kitu-core",
  "kitu-osc-ir",
@@ -1055,7 +1055,7 @@ dependencies = [
 [[package]]
 name = "kitu-transport"
 version = "0.1.0"
-source = "git+https://github.com/Nagitch/kitu-logic-processor?rev=ff97abdfbd99cd60a9735f3e56ac2ba1d42d7eb2#ff97abdfbd99cd60a9735f3e56ac2ba1d42d7eb2"
+source = "git+https://github.com/Nagitch/kitu-logic-processor?rev=085b695a735ebd35acb8712e80804f903e84e5bd#085b695a735ebd35acb8712e80804f903e84e5bd"
 dependencies = [
  "kitu-core",
  "kitu-osc-ir",
@@ -1070,7 +1070,7 @@ dependencies = [
 [[package]]
 name = "kitu-tsq1"
 version = "0.1.0"
-source = "git+https://github.com/Nagitch/kitu-logic-processor?rev=ff97abdfbd99cd60a9735f3e56ac2ba1d42d7eb2#ff97abdfbd99cd60a9735f3e56ac2ba1d42d7eb2"
+source = "git+https://github.com/Nagitch/kitu-logic-processor?rev=085b695a735ebd35acb8712e80804f903e84e5bd#085b695a735ebd35acb8712e80804f903e84e5bd"
 dependencies = [
  "anyhow",
  "kitu-core",
@@ -1085,7 +1085,7 @@ dependencies = [
 [[package]]
 name = "kitu-unity-ffi"
 version = "0.1.0"
-source = "git+https://github.com/Nagitch/kitu-logic-processor?rev=ff97abdfbd99cd60a9735f3e56ac2ba1d42d7eb2#ff97abdfbd99cd60a9735f3e56ac2ba1d42d7eb2"
+source = "git+https://github.com/Nagitch/kitu-logic-processor?rev=085b695a735ebd35acb8712e80804f903e84e5bd#085b695a735ebd35acb8712e80804f903e84e5bd"
 dependencies = [
  "kitu-core",
  "kitu-osc-ir",

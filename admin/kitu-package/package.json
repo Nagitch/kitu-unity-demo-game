@@ -57,7 +57,7 @@
     "svelte": "^5.0.0"
   },
   "dependencies": {
-    "@lucide/svelte": "^1.88.0",
+    "@lucide/svelte": "^1.89.0",
     "clsx": "^2.1.1",
     "tailwind-merge": "^3.7.3",
     "three": "^0.187.0"
@@ -65,12 +65,12 @@
   "devDependencies": {
     "@sveltejs/package": "^3.0.3",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/three": "^0.187.0",
     "svelte": "^5.60.2",
     "svelte-check": "^4.7.9",
     "typescript": "^6.0.3",
-    "vite": "^8.4.1",
+    "vite": "^8.4.2",
     "wasm-pack": "^0.15.1"
   },
   "packageManager": "pnpm@11.9.0"
