@@ -4,15 +4,15 @@ resolver = "2"
 
 [workspace.dependencies]
 anyhow = "1"
-kitu-app-actions = { git = "https://github.com/Nagitch/kitu-logic-processor", rev = "30e33eeda949670d99213dd320445c3d7bc4cdc9" }
-kitu-core = { git = "https://github.com/Nagitch/kitu-logic-processor", rev = "30e33eeda949670d99213dd320445c3d7bc4cdc9" }
-kitu-data-sqlite = { git = "https://github.com/Nagitch/kitu-logic-processor", rev = "30e33eeda949670d99213dd320445c3d7bc4cdc9" }
-kitu-data-tmd = { git = "https://github.com/Nagitch/kitu-logic-processor", rev = "30e33eeda949670d99213dd320445c3d7bc4cdc9" }
-kitu-ecs = { git = "https://github.com/Nagitch/kitu-logic-processor", rev = "30e33eeda949670d99213dd320445c3d7bc4cdc9" }
-kitu-osc-ir = { git = "https://github.com/Nagitch/kitu-logic-processor", rev = "30e33eeda949670d99213dd320445c3d7bc4cdc9" }
-kitu-runtime = { git = "https://github.com/Nagitch/kitu-logic-processor", rev = "30e33eeda949670d99213dd320445c3d7bc4cdc9" }
-kitu-scripting-rhai = { git = "https://github.com/Nagitch/kitu-logic-processor", rev = "30e33eeda949670d99213dd320445c3d7bc4cdc9" }
-kitu-shell = { git = "https://github.com/Nagitch/kitu-logic-processor", rev = "30e33eeda949670d99213dd320445c3d7bc4cdc9" }
-kitu-transport = { git = "https://github.com/Nagitch/kitu-logic-processor", rev = "30e33eeda949670d99213dd320445c3d7bc4cdc9" }
-kitu-tsq1 = { git = "https://github.com/Nagitch/kitu-logic-processor", rev = "30e33eeda949670d99213dd320445c3d7bc4cdc9" }
-kitu-unity-ffi = { git = "https://github.com/Nagitch/kitu-logic-processor", rev = "30e33eeda949670d99213dd320445c3d7bc4cdc9" }
+kitu-app-actions = { git = "https://github.com/Nagitch/kitu-logic-processor", rev = "ad3be40bf79e68fba386c0b9a79ead4c5294ac84" }
+kitu-core = { git = "https://github.com/Nagitch/kitu-logic-processor", rev = "ad3be40bf79e68fba386c0b9a79ead4c5294ac84" }
+kitu-data-sqlite = { git = "https://github.com/Nagitch/kitu-logic-processor", rev = "ad3be40bf79e68fba386c0b9a79ead4c5294ac84" }
+kitu-data-tmd = { git = "https://github.com/Nagitch/kitu-logic-processor", rev = "ad3be40bf79e68fba386c0b9a79ead4c5294ac84" }
+kitu-ecs = { git = "https://github.com/Nagitch/kitu-logic-processor", rev = "ad3be40bf79e68fba386c0b9a79ead4c5294ac84" }
+kitu-osc-ir = { git = "https://github.com/Nagitch/kitu-logic-processor", rev = "ad3be40bf79e68fba386c0b9a79ead4c5294ac84" }
+kitu-runtime = { git = "https://github.com/Nagitch/kitu-logic-processor", rev = "ad3be40bf79e68fba386c0b9a79ead4c5294ac84" }
+kitu-scripting-rhai = { git = "https://github.com/Nagitch/kitu-logic-processor", rev = "ad3be40bf79e68fba386c0b9a79ead4c5294ac84" }
+kitu-shell = { git = "https://github.com/Nagitch/kitu-logic-processor", rev = "ad3be40bf79e68fba386c0b9a79ead4c5294ac84" }
+kitu-transport = { git = "https://github.com/Nagitch/kitu-logic-processor", rev = "ad3be40bf79e68fba386c0b9a79ead4c5294ac84" }
+kitu-tsq1 = { git = "https://github.com/Nagitch/kitu-logic-processor", rev = "ad3be40bf79e68fba386c0b9a79ead4c5294ac84" }
+kitu-unity-ffi = { git = "https://github.com/Nagitch/kitu-logic-processor", rev = "ad3be40bf79e68fba386c0b9a79ead4c5294ac84" }
