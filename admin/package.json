@@ -43,7 +43,7 @@
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.76.0",
     "vite": "^8.4.3",
-    "wasm-pack": "^0.15.1"
+    "wasm-pack": "^0.15.2"
   },
   "packageManager": "pnpm@11.9.0"
 }
